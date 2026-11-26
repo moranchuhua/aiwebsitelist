@@ -1,0 +1,15 @@
+# 本地环境、依赖及运行产物
+.env
+backend/.venv/
+backend/.idea/
+__pycache__/
+.pytest_cache/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
+frontend/.vscode/
+uploads/*
+!uploads/.gitkeep
+.idea/
+*.log

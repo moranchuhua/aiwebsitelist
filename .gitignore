@@ -1,0 +1,43 @@
+# Dependencies
+**/node_modules/
+**/.npm-cache/
+
+# Python virtual environments and caches
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+
+# Build output and caches
+**/dist/
+**/dist-ssr/
+**/.astro/
+**/.vite/
+**/coverage/
+**/*.tsbuildinfo
+
+# Logs
+**/logs/
+**/*.log
+
+# Runtime uploads (keep directory placeholders)
+**/uploads/*
+!**/uploads/.gitkeep
+
+# Local environment variables (keep shareable examples)
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# Editor and operating system files
+**/.idea/
+**/.vscode/*
+!**/.vscode/extensions.json
+!**/.vscode/settings.json
+**/.DS_Store
+**/Thumbs.db
+**/Desktop.ini
+**/*.swp
+**/*.swo
